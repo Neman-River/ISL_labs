@@ -1,6 +1,6 @@
 # Statistical Learning (Python)
 
-My practical learning path alongside Stanford's **Introduction to Statistical Learning (ISL)** course on edX. Working through the theory and labs in Python using [ISLP](https://www.statlearning.com/).
+My practical learning path alongside Stanford's **Statistical Learning (ISL) with Python** course on edX. Working through the theory and labs in Python using [ISLP](https://www.statlearning.com/).
 
 ## Certificate
 
