@@ -10,12 +10,11 @@ My practical learning path alongside Stanford's **Introduction to Statistical Le
 
 | # | Chapter | My lab |
 |---|---------|--------|
-| 1 | Introduction | |
 | 2 | Statistical Learning | |
 | 3 | Linear Regression | |
 | 4 | Classification | |
 | 5 | Resampling Methods | [lab5.ipynb](lab5.ipynb) |
-| 6 | Model Selection | |
+| 6 | Model Selection and Regularization| |
 | 7 | Moving Beyond Linearity | [lab7.ipynb](lab7.ipynb) |
 | 8 | Tree-Based Methods | [lab8.ipynb](lab8.ipynb) |
 | 9 | Support Vector Machines | [lab9.ipynb](lab9.ipynb) |
